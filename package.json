@@ -1,0 +1,23 @@
+{
+  "name": "mirrorview",
+  "version": "37.10.0",
+  "description": "面镜 MirrorView —— 带数字人面试官的模拟面试练习软件（离线优先单文件 SPA）",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.mjs",
+    "visual": "node visual.mjs",
+    "build": "node scripts/_build_dist.mjs",
+    "serve": "node scripts/_serve_dist.mjs",
+    "extract-corpus": "node scripts/_extract_corpus.mjs",
+    "bake": "python scripts/_bake_edge.py"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "jszip": "^3.10.2",
+    "lamejs": "^1.2.1",
+    "mammoth": "^1.13.0",
+    "pdfjs-dist": "^3.11.174",
+    "puppeteer-core": "^25.17.0"
+  }
+}

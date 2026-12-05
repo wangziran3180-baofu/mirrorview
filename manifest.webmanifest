@@ -1,0 +1,18 @@
+{
+  "name": "面镜 MirrorView · 数字人模拟面试",
+  "short_name": "面镜",
+  "description": "数字人面试官模拟面试：五条 AI 大模型练习轨道，简历深挖 + 技术/业务双层追问 + 七维评估报告。",
+  "lang": "zh-CN",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#05070f",
+  "theme_color": "#05070f",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

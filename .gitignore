@@ -1,0 +1,21 @@
+# 隐私红线：真实简历与个人语料永不入库
+resumes/
+refs/
+_bench/
+_research/
+
+# 大体积生成产物
+voices/
+dist/
+.shots/
+
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+
+# 日志与临时文件
+*.log
+*.pid
+_local_check.html
+_pub_check.html
